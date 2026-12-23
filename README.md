@@ -1,13 +1,15 @@
 # 🚗 Car Price Predictor
 
-A **Streamlit** web app that predicts the selling price of a used car using a trained Random Forest scikit-learn pipeline.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://car-price-predictor-jlyvrglnbbkpwptpzt3emf.streamlit.app/)
+![Status](https://img.shields.io/badge/Deployment-Deployed-00B894?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## Live Demo
-- **Deployed App:** [car-price-predictor.streamlit.app](https://car-price-predictor-jlyvrglnbbkpwptpzt3emf.streamlit.app/)
+A **Streamlit** web app that predicts the selling price of a used car using a trained Random Forest scikit-learn pipeline.
 
 ## Features
 - Interactive inputs for brand, fuel type, seller type, transmission, ownership history, and more.
-- Loads the pre-trained `rf_pipeline.pkl` model for instant price predictions.
+- Loads the pre-trained `rf_pipeline.pkl` regression pipeline for instant price predictions.
 
 ## Files
 - `app.py` — Streamlit web interface and prediction logic.
